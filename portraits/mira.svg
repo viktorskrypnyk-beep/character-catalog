@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Міра, умовний портрет">
+ <rect width="64" height="64" fill="#d9eff0"/>
+ <circle cx="32" cy="22" r="10" fill="#996348"/>
+ <path d="M10 57c2-23 42-23 44 0" fill="#3a7477"/>
+</svg>
