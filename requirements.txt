@@ -1,0 +1,2 @@
+# Optional for Genshin API portrait conversion (offline UI works without it).
+Pillow>=10,<14
